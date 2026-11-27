@@ -1,0 +1,408 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Interactive Door Experience</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    .door-stage {
+      perspective: 1600px;
+      perspective-origin: 50% 50%;
+    }
+    .door-camera {
+      transform-style: preserve-3d;
+      transition: transform 2000ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .door-leaf {
+      transform-origin: 18% 50%;
+      transition: transform 1800ms cubic-bezier(0.22, 1, 0.36, 1), filter 1800ms ease;
+    }
+    .stage-open .door-leaf {
+      transform: rotateY(-78deg);
+      filter: brightness(0.85);
+    }
+    .stage-open .door-camera {
+      transform: scale(1.18) translateZ(120px);
+    }
+    .reveal-villa {
+      transition: transform 2200ms cubic-bezier(0.22, 1, 0.36, 1), opacity 1400ms ease;
+    }
+    .stage-open .reveal-villa {
+      transform: scale(1);
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .door-camera, .door-leaf, .reveal-villa {
+        transition-duration: 250ms !important;
+      }
+      .stage-open .door-camera {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Interactive 3D Door Prototype Stage -->
+  <section id="door-experience" class="relative w-full min-h-[760px] bg-charcoal text-warm-ivory overflow-hidden door-stage flex flex-col justify-between">
+    <!-- Background Revealed Villa (State 02 & 03) -->
+    <div id="villa-layer" class="reveal-villa absolute inset-0 z-0 opacity-35 scale-105">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDT1pqspGXKjDZPgBODxUt5kldlHMTg1ZsR0owNcGmJGMnM3Y_lAlE1_ywq3kRCoNlNjx_ypQiLKZT5ndPVkHWK-itl_LsA1vuswXPGMtKOASOaJITY4r-HoLLreaqLmG9est5FqSlJwXwF77iNlVpG3wU-puouJFH4T0bEljRy-IJssLgDVlOAKE1DRwbNkVVM-2THI1HFZI-5KKCBxtu6MzA_W3M5sdKTMGNIGM8xuijNwCN_i0WnhWAq" alt="Villa contemporánea en Costa Rica revelada tras el umbral" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-charcoal/55"></div>
+    </div>
+
+    <!-- Pivoting Architectural Entrance Layer (State 01 -> 02) -->
+    <div id="camera-rig" class="door-camera relative z-10 flex-1 flex flex-col justify-between px-page-margin-mobile md:px-page-margin-desktop py-gutter-xl">
+      <!-- Top Bar -->
+      <header class="flex items-center justify-between border-b border-pure-white/15 pb-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-label text-label-lg uppercase tracking-widest text-pure-white" data-design-text-token="label-lg">TERRA</span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-dark-tertiary hidden sm:inline" data-design-text-token="label-sm">Real Estate · Costa Rica</span>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <button id="lang-toggle" type="button" class="font-label text-label-sm uppercase tracking-widest text-pure-white hover:text-dark-tertiary transition-colors" data-design-text-token="label-sm">ES / EN</button>
+          <button id="skip-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-widest text-pure-white hover:text-dark-tertiary transition-colors border border-pure-white/40 px-gutter-md py-gutter-xs rounded-sm" data-design-text-token="label-sm">
+            <span data-i18n="skip">Saltar intro</span>
+            <i data-lucide="arrow-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- Center Threshold: Pivoting Teak Door & Entrance -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center my-auto py-gutter-xl">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-sm uppercase tracking-widest text-dark-tertiary" data-design-text-token="label-sm" data-i18n="eyebrow">Experiencia de bienvenida · Beyond the Door</span>
+          <h1 id="door-headline" class="font-display text-display-md-mobile lg:text-display-md text-pure-white text-balance" data-design-text-token="display-md" data-i18n="entranceQuote">
+            Todo lugar extraordinario comienza en un umbral.
+          </h1>
+          <p id="door-sub" class="font-body text-body-md text-warm-ivory max-w-prose text-pretty" data-design-text-token="body-md" data-i18n="entranceSub">
+            Toque la puerta pivotante de teca para atravesar el acceso arquitectónico y descubrir nuestra colección residencial en Costa Rica.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <button id="open-door-btn" data-component-id="button-inverse" data-component-type="button" data-component-variant="inverse" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-md bg-warm-ivory text-charcoal rounded-sm hover:bg-pure-white transition-colors duration-state-change">
+              <span class="font-label text-label-md uppercase tracking-widest" data-design-text-token="label-md" data-i18n="openBtn">Abrir la puerta</span>
+              <i data-lucide="door-open" class="w-4 h-4" stroke-width="1.5"></i>
+            </button>
+            <button id="replay-btn" type="button" class="hidden inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md border border-pure-white/40 text-pure-white rounded-sm hover:bg-pure-white/10 transition-colors duration-state-change">
+              <i data-lucide="rotate-ccw" class="w-4 h-4" stroke-width="1.5"></i>
+              <span class="font-label text-label-md uppercase tracking-widest" data-design-text-token="label-md" data-i18n="replayBtn">Reiniciar secuencia</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Pivoting Door Frame -->
+        <div class="lg:col-span-7 flex justify-center">
+          <button id="door-trigger" type="button" aria-label="Abrir la puerta arquitectónica" class="group relative w-full max-w-[540px] aspect-[16/10] border border-pure-white/25 bg-charcoal/50 p-gutter-md rounded-none text-left focus-visible:outline focus-visible:outline-2 focus-visible:outline-bronze">
+            <div class="door-leaf relative w-full h-full overflow-hidden border border-bronze/50">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhxWkOG-yyYpOi4RD73H371liu559FwHS89BQCQWQSugzb5nOpw7yZDTsfETKwl8s_88nuu5ni0iX-15KgszD8SwBrvaUB_BpMixCnrsNByNrM3ymKWaCicE5JUV2sppy9rJPkudXUhsqhSo2NlqRP__M-nXckoOMl0TkuAc-SI31YqB-sBupmetpQSHn_gxxd_l-ta0PV_3KUUggRgZ_o-u1TWZCZeGqtaHodr4e2iy7l5PGMvX7suR16ztA" alt="Entrada arquitectónica con muros de piedra volcánica y puerta pivotante de teca" class="w-full h-full object-cover">
+              <div class="absolute inset-0 bg-charcoal/35 group-hover:bg-charcoal/20 transition-colors"></div>
+              <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md flex items-center justify-between text-pure-white">
+                <span class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm" data-i18n="doorHint">Clic para abrir · Eje 3D</span>
+                <span class="w-2.5 h-8 border border-bronze bg-bronze/30"></span>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Bottom Status Strip -->
+      <footer class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-t border-pure-white/15 pt-gutter-md text-warm-ivory">
+        <span id="state-indicator" class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">Estado 01 / 03 — The Entrance</span>
+        <span class="font-body text-body-sm text-warm-ivory/90" data-design-text-token="body-sm">Duración: 2.0s · prefers-reduced-motion activo · 1 vez por sesión</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Codex Implementation Storyboard (States 01, 02, 03) -->
+  <main class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-section-lg">
+    <header class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-stone pb-gutter-xl mb-gutter-xl">
+      <div>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-sm" data-design-text-token="label-sm">Codex Implementation Storyboard</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-charcoal text-balance" data-design-text-token="headline-lg">Secuencia de Entrada — Beyond the Door</h2>
+      </div>
+      <p class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+        Especificación de los tres estados cinematográficos (1.5s–2.5s), respaldo sin WebGL mediante CSS 3D transforms y control de sesión única.
+      </p>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+      <!-- State 01 -->
+      <article class="bg-pure-white border border-stone flex flex-col">
+        <div class="aspect-[16/10] overflow-hidden bg-charcoal relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhxWkOG-yyYpOi4RD73H371liu559FwHS89BQCQWQSugzb5nOpw7yZDTsfETKwl8s_88nuu5ni0iX-15KgszD8SwBrvaUB_BpMixCnrsNByNrM3ymKWaCicE5JUV2sppy9rJPkudXUhsqhSo2NlqRP__M-nXckoOMl0TkuAc-SI31YqB-sBupmetpQSHn_gxxd_l-ta0PV_3KUUggRgZ_o-u1TWZCZeGqtaHodr4e2iy7l5PGMvX7suR16ztA" alt="Estado 01 — The Entrance" class="w-full h-full object-cover">
+          <span class="absolute top-gutter-md left-gutter-md bg-warm-ivory text-charcoal px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">0.0s · Estado 01</span>
+        </div>
+        <div class="p-card-padding flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-headline-sm text-charcoal" data-design-text-token="headline-sm">The Entrance</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Pantalla completa con puerta pivotante de madera natural, muros de piedra volcánica y concreto, logotipo TERRA, frase editorial y botón «Open the door» + «Skip Intro».
+          </p>
+        </div>
+      </article>
+
+      <!-- State 02 -->
+      <article class="bg-pure-white border border-stone flex flex-col">
+        <div class="aspect-[16/10] overflow-hidden bg-charcoal relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhxWkOG-yyYpOi4RD73H371liu559FwHS89BQCQWQSugzb5nOpw7yZDTsfETKwl8s_88nuu5ni0iX-15KgszD8SwBrvaUB_BpMixCnrsNByNrM3ymKWaCicE5JUV2sppy9rJPkudXUhsqhSo2NlqRP__M-nXckoOMl0TkuAc-SI31YqB-sBupmetpQSHn_gxxd_l-ta0PV_3KUUggRgZ_o-u1TWZCZeGqtaHodr4e2iy7l5PGMvX7suR16ztA" alt="Estado 02 — Interaction" class="w-full h-full object-cover scale-110 brightness-90">
+          <div class="absolute inset-0 bg-gradient-to-r from-charcoal/30 via-transparent to-bronze/25"></div>
+          <span class="absolute top-gutter-md left-gutter-md bg-warm-ivory text-charcoal px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">0.8s · Estado 02</span>
+        </div>
+        <div class="p-card-padding flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-headline-sm text-charcoal" data-design-text-token="headline-sm">Interaction</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Al hacer clic o tocar la puerta, la hoja gira sobre su eje 3D (rotateY -78deg), la luz cálida exterior aumenta y la cámara avanza suavemente.
+          </p>
+        </div>
+      </article>
+
+      <!-- State 03 -->
+      <article class="bg-pure-white border border-stone flex flex-col">
+        <div class="aspect-[16/10] overflow-hidden bg-charcoal relative">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDT1pqspGXKjDZPgBODxUt5kldlHMTg1ZsR0owNcGmJGMnM3Y_lAlE1_ywq3kRCoNlNjx_ypQiLKZT5ndPVkHWK-itl_LsA1vuswXPGMtKOASOaJITY4r-HoLLreaqLmG9est5FqSlJwXwF77iNlVpG3wU-puouJFH4T0bEljRy-IJssLgDVlOAKE1DRwbNkVVM-2THI1HFZI-5KKCBxtu6MzA_W3M5sdKTMGNIGM8xuijNwCN_i0WnhWAq" alt="Estado 03 — The Reveal" class="w-full h-full object-cover">
+          <span class="absolute top-gutter-md left-gutter-md bg-warm-ivory text-charcoal px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">2.0s · Estado 03</span>
+        </div>
+        <div class="p-card-padding flex flex-col gap-gutter-sm">
+          <h3 class="font-headline text-headline-sm text-charcoal" data-design-text-token="headline-sm">The Reveal</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            La propiedad tropical ocupa todo el viewport, emerge la barra de navegación sticky, se revela el titular principal y aparecen los botones de exploración.
+          </p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+
+      const stage = document.getElementById('door-experience');
+      const openBtn = document.getElementById('open-door-btn');
+      const doorTrigger = document.getElementById('door-trigger');
+      const skipBtn = document.getElementById('skip-btn');
+      const replayBtn = document.getElementById('replay-btn');
+      const stateIndicator = document.getElementById('state-indicator');
+      const headline = document.getElementById('door-headline');
+      const sub = document.getElementById('door-sub');
+      const langToggle = document.getElementById('lang-toggle');
+
+      let lang = 'es';
+      const copy = {
+        es: {
+          skip: 'Saltar intro',
+          eyebrow: 'Experiencia de bienvenida · Beyond the Door',
+          entranceQuote: 'Todo lugar extraordinario comienza en un umbral.',
+          entranceSub: 'Toque la puerta pivotante de teca para atravesar el acceso arquitectónico y descubrir nuestra colección residencial en Costa Rica.',
+          openBtn: 'Abrir la puerta',
+          replayBtn: 'Reiniciar secuencia',
+          doorHint: 'Clic para abrir · Eje 3D',
+          revealTitle: 'Encuentra tu lugar en lo extraordinario.',
+          revealSub: 'Bienvenido a TERRA. Residencias contemporáneas, villas costeras y terrenos excepcionales en Costa Rica.'
+        },
+        en: {
+          skip: 'Skip Intro',
+          eyebrow: 'Welcome Experience · Beyond the Door',
+          entranceQuote: 'Every extraordinary place begins somewhere.',
+          entranceSub: 'Touch the pivoting teak door to step past the architectural threshold and discover our curated residences in Costa Rica.',
+          openBtn: 'Open the door',
+          replayBtn: 'Replay sequence',
+          doorHint: 'Click to open · 3D Pivot',
+          revealTitle: 'Find your place in the extraordinary.',
+          revealSub: 'Welcome to TERRA. Contemporary residences, coastal villas, and exceptional land across Costa Rica.'
+        }
+      };
+
+      function triggerReveal(instant = false) {
+        stage.classList.add('stage-open');
+        if (!instant) {
+          stateIndicator.textContent = 'Estado 02 / 03 — Interaction (Opening 3D Pivot...)';
+        }
+        setTimeout(() => {
+          stateIndicator.textContent = 'Estado 03 / 03 — The Reveal (Homepage Active)';
+          headline.textContent = copy[lang].revealTitle;
+          sub.textContent = copy[lang].revealSub;
+          openBtn.classList.add('hidden');
+          replayBtn.classList.remove('hidden');
+          try {
+            sessionStorage.setItem('terra_intro_seen', 'true');
+          } catch (e) {}
+        }, instant ? 50 : 1600);
+      }
+
+      function resetSequence() {
+        stage.classList.remove('stage-open');
+        stateIndicator.textContent = 'Estado 01 / 03 — The Entrance';
+        headline.textContent = copy[lang].entranceQuote;
+        sub.textContent = copy[lang].entranceSub;
+        openBtn.classList.remove('hidden');
+        replayBtn.classList.add('hidden');
+      }
+
+      openBtn.addEventListener('click', () => triggerReveal(false));
+      doorTrigger.addEventListener('click', () => triggerReveal(false));
+      skipBtn.addEventListener('click', () => triggerReveal(true));
+      replayBtn.addEventListener('click', resetSequence);
+
+      langToggle.addEventListener('click', () => {
+        lang = lang === 'es' ? 'en' : 'es';
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (copy[lang][key]) el.textContent = copy[lang][key];
+        });
+        if (stage.classList.contains('stage-open')) {
+          headline.textContent = copy[lang].revealTitle;
+          sub.textContent = copy[lang].revealSub;
+        }
+      });
+    });
+  </script>
+
+
+</body></html>

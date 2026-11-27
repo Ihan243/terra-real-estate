@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "WebGL, keyboard opening, removal and session persistence",
+    "Homepage filter handoff and favorites add, persist, remove",
+    "Eleven filter dimensions, sorting, list, markers, zoom, keyboard pan and preview",
+    "Gallery, keyboard and viewing handoff",
+    "Three simulated forms, required fields, past date rejection and confirmations",
+    "Language persistence, title and HTML language",
+    "28 sitemap routes, initial HTML and invalid slug",
+    "Seven responsive widths across nine views, mobile drawer, navigation and services",
+    "Mobile WebGL, skip and reduced motion",
+    "No-WebGL fallback and access to HTML without JavaScript",
+    "Price interval, empty location and direct English HTML",
+    "Entrance CTA at seven widths and direct raycast click on the door",
+    "Touch gallery navigation",
+    "No console or runtime errors"
+  ],
+  "errors": []
+}

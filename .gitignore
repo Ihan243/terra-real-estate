@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+*.tsbuildinfo
+
+# Local configuration and secrets
+.env
+.env.*
+*.env
+.npmrc
+.netrc
+.git-credentials
+credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary files and local tools
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.codex/
+coverage/
+playwright-report/
+test-results/
+tmp/
+temp/

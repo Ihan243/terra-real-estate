@@ -1,0 +1,287 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Ubicaciones en Costa Rica</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="sticky top-0 z-50 bg-warm-ivory border-b border-stone">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="flex items-baseline gap-gutter-sm">
+        <span class="font-label text-label-lg uppercase tracking-widest text-charcoal font-semibold">TERRA</span>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary hidden xl:inline">Real Estate</span>
+      </a>
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Inicio</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Propiedades</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal pb-gutter-xs">Ubicaciones</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Servicios</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Nosotros</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Contacto</a>
+      </nav>
+      <a href="#locations-list" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm uppercase tracking-widest">Explorar</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-section-lg">
+    <header class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-end border-b border-stone pb-gutter-xl mb-section-sm">
+      <div class="md:col-span-7">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-sm">Geografía &amp; Arquitectura · Costa Rica</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-lg text-charcoal text-balance">Siete enclaves excepcionales.</h1>
+      </div>
+      <p class="md:col-span-5 font-body text-body-md text-light-on-surface-variant text-pretty">
+        Cada región posee un microclima, una topografía y un lenguaje arquitectónico propio. Seleccione una ubicación para explorar su carácter y residencias disponibles.
+      </p>
+    </header>
+
+    <div id="locations-list" class="flex flex-col gap-section-sm">
+      <!-- Location 1: Escazú -->
+      <article class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center border-b border-stone pb-section-sm">
+        <div class="md:col-span-7 aspect-[16/10] overflow-hidden border border-stone">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ42VEWzIx2QlMPHXAXuUImmk6cOcC9u3ug6luChwW9YVqM86aW2gwCxPGQI4EVVgKTbvQoBQ8TKdnnR1dJlTc4aDqOmFllQ4-KB8tDiRg3tNXc6lk3YyQmN2Zuoyy94gUgU2I78aLlj8q_813z_Dg_TYQ6mkeO6DkNp44eIrrAuW0khjWwdX2f0k1i2vRAfScMlcUXolWZBg72YMZVKUO2y3hdro6srWM5m9tyNwT-j_2-9jkVlQu2GsVNxY" alt="Escazú, San José" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Valle Central · 1 Propiedad Demo</span>
+          <h2 class="font-headline text-headline-lg text-charcoal">Escazú</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Colinas con vistas panorámicas al Valle Central, clima templado de montaña y residencias contemporáneas en concreto, vidrio y piedra volcánica.</p>
+          <p class="font-body text-body-sm text-charcoal"><strong>Estilo:</strong> Modernismo tropical de altura · <strong>Zona:</strong> Colegios internacionales, gastronomía, privacidad.</p>
+          <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal self-start pb-gutter-xs hover:text-light-tertiary">
+            <span>Explorar Casa Horizonte ($895,000)</span><i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Location 2: Santa Ana -->
+      <article class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center border-b border-stone pb-section-sm">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md order-2 md:order-1">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Valle Central · 1 Propiedad Demo</span>
+          <h2 class="font-headline text-headline-lg text-charcoal">Santa Ana</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Valle soleado al oeste de San José, reconocido por sus fincas privadas, arquitectura horizontal de patios centrales y conectividad inmediata.</p>
+          <p class="font-body text-body-sm text-charcoal"><strong>Estilo:</strong> Villas horizontales en teca y caliza · <strong>Zona:</strong> Clubes ecuestres, reservas naturales.</p>
+          <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal self-start pb-gutter-xs hover:text-light-tertiary">
+            <span>Explorar Villa Oliva ($650,000)</span><i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+          </a>
+        </div>
+        <div class="md:col-span-7 aspect-[16/10] overflow-hidden border border-stone order-1 md:order-2">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCPTvbSXP3TDX8I45QHQHxz6FIL-E68pc0h7XwMTbBQQrNpKKqRr45L54SScez56l02GlfhXrysKXrUp9DnEWddIDXW4YDkAysnfyF1cKiYSiZ034C7wgz_Eowu_HIzpIgdBC7ZXWHxbRap0qqodke8-DnA1wuyW9WDSaftK5YtSplX-Gi0wgh0TZyrU4fG6YApvs3cLhcsc_TBexJLwSZ7bVP1pofPxbBJVMg4JeEssWN6i1Pl3F2EV1Xv9kZLEto" alt="Santa Ana, San José" class="w-full h-full object-cover">
+        </div>
+      </article>
+
+      <!-- Location 3: Rohrmoser -->
+      <article class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center border-b border-stone pb-section-sm">
+        <div class="md:col-span-7 aspect-[16/10] overflow-hidden border border-stone">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoNVsGLtyDfAcV_9tF-9Ysb5CV6o_E7Yu7wpKO8EHuX_XikB5f28Z78X68duaY6icDY5jZMJUPvQ0j3pVDDyhwhQtPuaiDIbsxAlYctADgrkhNanAdoegjfCvp00sCoDVCXnHUrljaKcs2atVX8B-KfHhQ46JOHpNfPCICN2sh9ssBU0bdkoVRZpqPDxZx4oSHhpl7fISGqtEZ52pwWHcnAyC1FO8HUfb7fvpKfBSQ1yr9pyZ7HNpSrync0RehcYJ6dw" alt="Rohrmoser, San José" class="w-full h-full object-cover">
+        </div>
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Valle Central · 1 Propiedad Demo</span>
+          <h2 class="font-headline text-headline-lg text-charcoal">Rohrmoser</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">Bulevares arbolados junto al Parque La Sabana que combinan residencias diplomáticas con lofts y penthouses de diseño contemporáneo.</p>
+          <p class="font-body text-body-sm text-charcoal"><strong>Estilo:</strong> Lofts urbanos y torres boutique · <strong>Zona:</strong> Vida caminable, cafés de autor, parques.</p>
+          <a href="#top" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal self-start pb-gutter-xs hover:text-light-tertiary">
+            <span>Explorar The Urban Loft ($285,000)</span><i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Remaining 4 Coastal Locations Grid: Jacó, Tamarindo, Nosara, Papagayo -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[16/10] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrAC8l85iJhsn5wR3bduJFw71qQk1S32ucuOPb-uHYAIXUdsLiDAIotZOui9shLP31LYtuOrs1QUfEeogINj-K0u0HH0Ry0sHjC-tGjxMmJTesKKfQ6YmT_7ae6kxxGS1SQM0gPutevrlboKed96HJ3JMZOT8SjBhLA2qzWV5FUUmBNUuHGrxcOlU89sNt33EYzK0msrhHp-qaDtt1uObGLEPZBhacNnwlGA7_QutEq6pd9QGwf6loteFQ" alt="Jacó" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Pacífico Central · Pacific Residence ($780,000)</span>
+            <h2 class="font-headline text-headline-md text-charcoal">Jacó</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Bahía de acceso rápido desde San José con residencias en acantilados frente al Pacífico y arquitectura abierta al océano.</p>
+          </div>
+        </article>
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[16/10] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCKaVCCNhFgfcs0lyIzrCd6PJozpUupruHbnhvW2e9TLl9AXdQjz4HpOlDHEj3sH_Ip8UUeFzS7ZuAkwQtOmf1pGWzA3b4VwcYlor9eLklaZoyWwp46MnUQ7DYEAuUDDT7nKS--utMDgYp9Q1mOsiESB4sD3OnftjhiFpjxUolkvWwaXJ35wdpofLorpyR7FLOrSYJ9mJxUUHosiD08djkl0QSxiE0M-9ylduNMLoAzjDrU0E1TVhHYV4zzn3BOLlBe2g" alt="Tamarindo" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Guanacaste · Casa Brisa ($1,250,000)</span>
+            <h2 class="font-headline text-headline-md text-charcoal">Tamarindo</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Puesta de sol sobre el Pacífico Norte, villas en piedra caliza y maderas nobles rodeadas de bosque seco tropical.</p>
+          </div>
+        </article>
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[16/10] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCY553lRdoVnj_552shJBTnkuYL3StJz3m6O3gjMZ-b1JN5gbVsnpcOsmi87TJ0Zxyp_MdwNLuq23kuaABJRLlZC_U_0kOnLDJ55CCaWVeN-Tl6XvDa99zr7CPXATIu5DPGC7ghboXzQ4W4W34QaiWOipRtZOpHXqmLm5HBX6qyaoRn8KIhxN0NIOucY7I-xuMrDxoE9vcFD7Q8ZiU5_FYH29IckeOKSKqt6Zx6hZPTwkRnvBjCY8jM4QyqQA" alt="Nosara" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Guanacaste · Canopy Estate ($1,450,000)</span>
+            <h2 class="font-headline text-headline-md text-charcoal">Nosara</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Santuario de bienestar y arquitectura sostenible integrada en la copa de los árboles frente a playas vírgenes.</p>
+          </div>
+        </article>
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[16/10] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrC2FcF54KJGedhdLvYv5hIQlsvr8n2m2R72j9JVYxu1egBEMXkXxaS2Jm1wG9hmUNCQyNYHvvtqMLM_KkpcK6Mb5xNo_Tdq0kzVJ90FamvhJ4kE5jdU0LC6SKSQHMXUh1unrRAA1LINNTeIkgR4aBTs8EMZ8nlI3qIXYxab1HrosnSMhW_U4DtR024wSN8SgXLijMeaPWxXoFNJUwzUokjNKiioQWlwBEGPHLY8nlX2CEeZc-YvvflWMo8s0Q" alt="Papagayo" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Guanacaste · Enclave Privado</span>
+            <h2 class="font-headline text-headline-md text-charcoal">Península Papagayo</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Riscos sobre aguas turquesas, marina privada y arquitectura de autor con estándares internacionales de conservación.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-charcoal text-warm-ivory py-section-sm border-t border-pure-white/10">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg uppercase tracking-widest text-pure-white">TERRA — Real Estate</span>
+        <span class="font-body text-body-sm text-warm-ivory/80">Designed &amp; Developed by AB Studio · Concept website — Demonstration project.</span>
+      </div>
+      <span class="font-label text-label-sm uppercase tracking-widest text-warm-ivory/80">7 Ubicaciones en Costa Rica</span>
+    </div>
+  </footer>
+
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+
+
+</body></html>

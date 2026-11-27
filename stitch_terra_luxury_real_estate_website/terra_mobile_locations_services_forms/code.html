@@ -1,0 +1,210 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Ubicaciones, Servicios y Formularios Móvil (390px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[884px] antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <header class="sticky top-0 z-40 bg-warm-ivory border-b border-stone px-page-margin-mobile h-16 flex items-center justify-between">
+    <span class="font-label text-label-md uppercase tracking-widest text-charcoal font-semibold">TERRA</span>
+    <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Móvil · 390px</span>
+  </header>
+
+  <main class="px-page-margin-mobile py-gutter-xl flex flex-col gap-section-sm">
+    <!-- Mobile 3D Door Compact Preview -->
+    <section class="bg-charcoal text-warm-ivory p-gutter-lg flex flex-col gap-gutter-md">
+      <span class="font-label text-label-sm uppercase tracking-widest text-dark-tertiary">Beyond the Door · Móvil</span>
+      <h1 class="font-display text-display-md-mobile text-pure-white" data-design-text-token="display-md-mobile">Todo lugar extraordinario comienza en un umbral.</h1>
+      <div class="aspect-[16/10] overflow-hidden border border-dark-tertiary/50">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhxWkOG-yyYpOi4RD73H371liu559FwHS89BQCQWQSugzb5nOpw7yZDTsfETKwl8s_88nuu5ni0iX-15KgszD8SwBrvaUB_BpMixCnrsNByNrM3ymKWaCicE5JUV2sppy9rJPkudXUhsqhSo2NlqRP__M-nXckoOMl0TkuAc-SI31YqB-sBupmetpQSHn_gxxd_l-ta0PV_3KUUggRgZ_o-u1TWZCZeGqtaHodr4e2iy7l5PGMvX7suR16ztA" alt="Puerta pivotante móvil" class="w-full h-full object-cover">
+      </div>
+      <span class="font-body text-body-sm text-warm-ivory/85">Toque para abrir · Respaldo CSS 3D sin WebGL</span>
+    </section>
+
+    <!-- Mobile Locations -->
+    <section class="flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-charcoal" data-design-text-token="headline-lg-mobile">Ubicaciones</h2>
+      <div class="divide-y divide-stone border-t border-b border-stone">
+        <div class="py-gutter-sm flex justify-between"><span class="font-headline text-headline-sm">Escazú · Santa Ana · Rohrmoser</span><span class="font-label text-label-sm text-light-secondary">Valle</span></div>
+        <div class="py-gutter-sm flex justify-between"><span class="font-headline text-headline-sm">Jacó · Tamarindo · Nosara · Papagayo</span><span class="font-label text-label-sm text-light-secondary">Costa</span></div>
+      </div>
+    </section>
+
+    <!-- Mobile Services -->
+    <section class="flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-charcoal" data-design-text-token="headline-lg-mobile">Servicios</h2>
+      <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-surface-variant">
+        <li>01. Compra y venta de propiedades</li>
+        <li>02. Alquileres y asesoría inmobiliaria</li>
+        <li>03. Comercialización y acompañamiento</li>
+      </ul>
+    </section>
+
+    <!-- Mobile Viewing Request Form -->
+    <section class="bg-pure-white border border-stone p-gutter-lg flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-charcoal">Solicitar Visita (Demo)</h2>
+      <input type="text" placeholder="Nombre completo" class="w-full px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm">
+      <input type="email" placeholder="Correo electrónico" class="w-full px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm">
+      <input type="date" class="w-full px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm">
+      <button type="button" class="w-full py-gutter-md bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest">Enviar solicitud</button>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-warm-ivory px-page-margin-mobile py-gutter-xl text-body-sm">
+    <p>Designed &amp; Developed by AB Studio · Concept website.</p>
+  </footer>
+
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+
+
+</body></html>

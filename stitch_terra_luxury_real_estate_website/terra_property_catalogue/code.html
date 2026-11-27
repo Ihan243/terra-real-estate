@@ -1,0 +1,562 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Catálogo de Propiedades | Costa Rica</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-warm-ivory border-b border-stone">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="flex items-baseline gap-gutter-sm">
+        <span class="font-label text-label-lg uppercase tracking-widest text-charcoal font-semibold" data-design-text-token="label-lg">TERRA</span>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary hidden xl:inline" data-design-text-token="label-sm">Real Estate</span>
+      </a>
+
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal transition-colors" data-design-text-token="label-sm">Inicio</a>
+        <a href="#catalogue" class="font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal pb-gutter-xs" data-design-text-token="label-sm">Propiedades</a>
+        <a href="#catalogue" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal transition-colors" data-design-text-token="label-sm">Ubicaciones</a>
+        <a href="#catalogue" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal transition-colors" data-design-text-token="label-sm">Servicios</a>
+        <a href="#catalogue" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal transition-colors" data-design-text-token="label-sm">Nosotros</a>
+        <a href="#catalogue" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal transition-colors" data-design-text-token="label-sm">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <button id="lang-btn" type="button" class="px-gutter-sm py-gutter-xs border border-stone rounded-sm font-label text-label-sm uppercase tracking-widest text-charcoal hover:border-charcoal transition-colors" data-design-text-token="label-sm">ES / EN</button>
+        <a href="#catalogue" data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm hover:bg-light-primary-container transition-colors">
+          <span class="font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">Favoritos (<span id="fav-count">2</span>)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="catalogue" class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-section-sm md:py-section-lg">
+    <!-- Page Header -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-stone pb-gutter-xl mb-gutter-xl">
+      <div>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-sm" data-design-text-token="label-sm">Catálogo Residencial · Datos Ficticios de Demostración</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-charcoal text-balance" data-design-text-token="display-md">Propiedades en Costa Rica</h1>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant mr-gutter-sm" data-design-text-token="label-sm">Vista:</span>
+        <button id="view-grid-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest">
+          <i data-lucide="layout-grid" class="w-4 h-4" stroke-width="1.5"></i><span>Grid</span>
+        </button>
+        <button id="view-list-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-pure-white border border-stone text-charcoal rounded-sm font-label text-label-sm uppercase tracking-widest hover:border-charcoal">
+          <i data-lucide="list" class="w-4 h-4" stroke-width="1.5"></i><span>List</span>
+        </button>
+        <button id="view-map-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-pure-white border border-stone text-charcoal rounded-sm font-label text-label-sm uppercase tracking-widest hover:border-charcoal">
+          <i data-lucide="map" class="w-4 h-4" stroke-width="1.5"></i><span>Map</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Comprehensive Filter Bar -->
+    <section aria-label="Filtros de propiedades" class="bg-pure-white border border-stone p-gutter-lg mb-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Operación</span>
+          <select id="f-op" class="px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal focus:border-charcoal focus:ring-0">
+            <option value="all">Venta y Alquiler</option>
+            <option value="venta">En Venta</option>
+            <option value="alquiler">En Alquiler</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Ubicación</span>
+          <select id="f-loc" class="px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal focus:border-charcoal focus:ring-0">
+            <option value="all">Todas</option>
+            <option value="Escazú">Escazú</option>
+            <option value="Santa Ana">Santa Ana</option>
+            <option value="Rohrmoser">Rohrmoser</option>
+            <option value="Jacó">Jacó</option>
+            <option value="Tamarindo">Tamarindo</option>
+            <option value="Nosara">Nosara</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Tipo</span>
+          <select id="f-type" class="px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal focus:border-charcoal focus:ring-0">
+            <option value="all">Todos</option>
+            <option value="Residencia">Residencia</option>
+            <option value="Villa">Villa</option>
+            <option value="Apartamento">Apartamento</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Precio Máx (USD)</span>
+          <select id="f-price" class="px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal focus:border-charcoal focus:ring-0">
+            <option value="9999999">Sin límite</option>
+            <option value="500000">Hasta $500,000</option>
+            <option value="900000">Hasta $900,000</option>
+            <option value="1500000">Hasta $1,500,000</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Habitaciones</span>
+          <select id="f-beds" class="px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal focus:border-charcoal focus:ring-0">
+            <option value="0">Cualquiera</option>
+            <option value="2">2+ Hab</option>
+            <option value="3">3+ Hab</option>
+            <option value="4">4+ Hab</option>
+          </select>
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Ordenar por</span>
+          <select id="f-sort" class="px-gutter-sm py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal focus:border-charcoal focus:ring-0">
+            <option value="relevance">Relevancia</option>
+            <option value="price-asc">Precio: menor a mayor</option>
+            <option value="price-desc">Precio: mayor a menor</option>
+            <option value="area-desc">Área de construcción</option>
+          </select>
+        </label>
+      </div>
+
+      <!-- Secondary Filter Row: Baths, Area, Amenities & Reset -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-stone">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">Amenidades:</span>
+          <button type="button" data-amenity="Piscina" class="amenity-chip px-gutter-sm py-gutter-xs border border-stone rounded-sm font-body text-body-sm text-charcoal hover:border-charcoal transition-colors">Piscina</button>
+          <button type="button" data-amenity="Vista al mar" class="amenity-chip px-gutter-sm py-gutter-xs border border-stone rounded-sm font-body text-body-sm text-charcoal hover:border-charcoal transition-colors">Vista al mar</button>
+          <button type="button" data-amenity="Seguridad 24/7" class="amenity-chip px-gutter-sm py-gutter-xs border border-stone rounded-sm font-body text-body-sm text-charcoal hover:border-charcoal transition-colors">Seguridad 24/7</button>
+          <button type="button" data-amenity="Terraza" class="amenity-chip px-gutter-sm py-gutter-xs border border-stone rounded-sm font-body text-body-sm text-charcoal hover:border-charcoal transition-colors">Terraza</button>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <span id="results-counter" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Mostrando 6 propiedades</span>
+          <button id="simulate-loading-btn" type="button" class="font-label text-label-sm uppercase tracking-widest text-light-secondary hover:text-charcoal underline">Simular carga</button>
+          <button id="clear-filters-btn" type="button" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-widest text-charcoal border border-stone px-gutter-md py-gutter-xs rounded-sm hover:border-charcoal">
+            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5" stroke-width="1.5"></i><span>Limpiar filtros</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loading Skeleton State (Hidden by default) -->
+    <div id="loading-state" class="hidden grid grid-cols-1 md:grid-cols-3 gap-gutter-xl mb-gutter-xl">
+      <div class="bg-pure-white border border-stone p-gutter-md animate-pulse">
+        <div class="aspect-[4/3] bg-light-surface-container-high mb-gutter-md"></div>
+        <div class="h-4 bg-light-surface-container-high w-1/3 mb-gutter-sm"></div>
+        <div class="h-6 bg-light-surface-container-high w-2/3"></div>
+      </div>
+      <div class="bg-pure-white border border-stone p-gutter-md animate-pulse">
+        <div class="aspect-[4/3] bg-light-surface-container-high mb-gutter-md"></div>
+        <div class="h-4 bg-light-surface-container-high w-1/3 mb-gutter-sm"></div>
+        <div class="h-6 bg-light-surface-container-high w-2/3"></div>
+      </div>
+      <div class="bg-pure-white border border-stone p-gutter-md animate-pulse">
+        <div class="aspect-[4/3] bg-light-surface-container-high mb-gutter-md"></div>
+        <div class="h-4 bg-light-surface-container-high w-1/3 mb-gutter-sm"></div>
+        <div class="h-6 bg-light-surface-container-high w-2/3"></div>
+      </div>
+    </div>
+
+    <!-- Empty State (Hidden by default) -->
+    <div id="empty-state" class="hidden bg-pure-white border border-stone p-section-sm text-center flex flex-col items-center gap-gutter-md mb-gutter-xl">
+      <i data-lucide="search-x" class="w-8 h-8 text-light-secondary" stroke-width="1.25"></i>
+      <h2 class="font-headline text-headline-md text-charcoal">Sin resultados para estos criterios</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant max-w-md">Ajuste el rango de precio, ubicación o amenidades para descubrir otras residencias disponibles en Costa Rica.</p>
+      <button id="empty-reset-btn" type="button" class="px-gutter-xl py-gutter-sm bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest">Restablecer filtros</button>
+    </div>
+
+    <!-- Grid / List Container -->
+    <div id="properties-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl"></div>
+
+    <!-- Split Map View Container (Hidden by default) -->
+    <div id="map-view-container" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <div id="map-list-column" class="lg:col-span-5 flex flex-col gap-gutter-md max-h-[680px] overflow-y-auto pr-gutter-xs"></div>
+      <div class="lg:col-span-7 bg-pure-white border border-stone p-gutter-lg relative min-h-[600px] flex flex-col justify-between">
+        <div class="flex items-center justify-between border-b border-stone pb-gutter-md mb-gutter-md">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Mapa Interactivo Demostrativo</span>
+            <h2 class="font-headline text-headline-sm text-charcoal">Costa Rica — Valle Central &amp; Pacífico</h2>
+          </div>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Seleccione un marcador</span>
+        </div>
+
+        <!-- Stylized Architectural Vector Map of Costa Rica Regions -->
+        <div class="relative flex-1 bg-light-surface-container border border-stone overflow-hidden min-h-[420px]">
+          <svg viewBox="0 0 800 500" class="w-full h-full object-cover" aria-label="Mapa ilustrativo de ubicaciones en Costa Rica">
+            <rect width="800" height="500" fill="#EAE8E2"></rect>
+            <path d="M0,120 Q180,180 260,300 T420,500 L0,500 Z" fill="#D9D4CA" opacity="0.55"></path>
+            <path d="M120,80 L300,140 L480,220 L650,340" stroke="#777D6B" stroke-width="1.5" stroke-dasharray="6 6" fill="none"></path>
+            <text x="60" y="450" fill="#454742" font-family="Manrope" font-size="12" letter-spacing="2">OCÉANO PACÍFICO</text>
+            <text x="480" y="90" fill="#454742" font-family="Manrope" font-size="12" letter-spacing="2">VALLE CENTRAL</text>
+          </svg>
+
+          <!-- Interactive Markers -->
+          <button type="button" data-prop-id="casa-horizonte" style="left: 62%; top: 44%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 px-gutter-sm py-gutter-xs bg-charcoal text-pure-white rounded-sm font-label text-label-sm tabular-nums hover:bg-light-tertiary transition-colors">$895K</button>
+          <button type="button" data-prop-id="villa-oliva" style="left: 54%; top: 48%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 px-gutter-sm py-gutter-xs bg-pure-white border border-charcoal text-charcoal rounded-sm font-label text-label-sm tabular-nums hover:bg-charcoal hover:text-pure-white transition-colors">$650K</button>
+          <button type="button" data-prop-id="urban-loft" style="left: 68%; top: 40%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 px-gutter-sm py-gutter-xs bg-pure-white border border-charcoal text-charcoal rounded-sm font-label text-label-sm tabular-nums hover:bg-charcoal hover:text-pure-white transition-colors">$285K</button>
+          <button type="button" data-prop-id="pacific-residence" style="left: 44%; top: 68%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 px-gutter-sm py-gutter-xs bg-pure-white border border-charcoal text-charcoal rounded-sm font-label text-label-sm tabular-nums hover:bg-charcoal hover:text-pure-white transition-colors">$780K</button>
+          <button type="button" data-prop-id="casa-brisa" style="left: 22%; top: 26%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 px-gutter-sm py-gutter-xs bg-pure-white border border-charcoal text-charcoal rounded-sm font-label text-label-sm tabular-nums hover:bg-charcoal hover:text-pure-white transition-colors">$1.25M</button>
+          <button type="button" data-prop-id="canopy-estate" style="left: 26%; top: 44%;" class="map-pin absolute -translate-x-1/2 -translate-y-1/2 px-gutter-sm py-gutter-xs bg-pure-white border border-charcoal text-charcoal rounded-sm font-label text-label-sm tabular-nums hover:bg-charcoal hover:text-pure-white transition-colors">$1.45M</button>
+        </div>
+
+        <!-- Selected Marker Preview Card -->
+        <div id="map-preview-card" class="mt-gutter-md bg-warm-ivory border border-stone p-gutter-md flex items-center gap-gutter-md">
+          <img id="map-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCJ42VEWzIx2QlMPHXAXuUImmk6cOcC9u3ug6luChwW9YVqM86aW2gwCxPGQI4EVVgKTbvQoBQ8TKdnnR1dJlTc4aDqOmFllQ4-KB8tDiRg3tNXc6lk3YyQmN2Zuoyy94gUgU2I78aLlj8q_813z_Dg_TYQ6mkeO6DkNp44eIrrAuW0khjWwdX2f0k1i2vRAfScMlcUXolWZBg72YMZVKUO2y3hdro6srWM5m9tyNwT-j_2-9jkVlQu2GsVNxY" alt="Casa Horizonte" class="w-28 h-20 object-cover border border-stone">
+          <div class="flex-1 min-w-0">
+            <span id="map-preview-loc" class="font-label text-label-sm uppercase tracking-widest text-light-secondary block">Escazú</span>
+            <h3 id="map-preview-title" class="font-headline text-headline-sm text-charcoal truncate">Casa Horizonte</h3>
+            <p id="map-preview-meta" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">$895,000 USD · 4 Hab · 480 m²</p>
+          </div>
+          <a href="#catalogue" class="px-gutter-md py-gutter-sm bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest">Explorar</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-charcoal text-warm-ivory py-section-sm border-t border-pure-white/10">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg uppercase tracking-widest text-pure-white">TERRA — Real Estate</span>
+        <span class="font-body text-body-sm text-warm-ivory/80">Designed &amp; Developed by AB Studio · Concept website — Demonstration project.</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-gutter-lg font-label text-label-sm uppercase tracking-widest text-warm-ivory/90">
+        <a href="#catalogue" class="hover:text-bronze">Propiedades</a>
+        <a href="#catalogue" class="hover:text-bronze">Ubicaciones</a>
+        <a href="#catalogue" class="hover:text-bronze">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="8db4f15fa00fb757===../../images/prop_casa_horizonte.jpg|||20679aa0db0418bc===../../images/interior_living_warm.jpg|||7a25ec2d1b324f7c===../../images/prop_residencia_bosque.jpg|||9ae9af4135107b33===../../images/interior_kitchen_stone.jpg|||68e431811928de48===../../images/prop_villa_brisa.jpg|||20679aa0db0418bc===../../images/interior_living_warm.jpg|||51ca1fa84ad1a9ea===../../images/prop_casa_brisa_tamarindo.jpg|||9ae9af4135107b33===../../images/interior_kitchen_stone.jpg|||a2c9073a3a32198e===../../images/prop_penthouse_rohrmoser.jpg|||20679aa0db0418bc===../../images/interior_living_warm.jpg|||f973c3a8f5ce4a3b===../../images/prop_canopy_nosara.jpg|||9ae9af4135107b33===../../images/interior_kitchen_stone.jpg">
+    const PROPERTIES = [
+      { id: 'casa-horizonte', name: 'Casa Horizonte', location: 'Escazú', op: 'venta', type: 'Residencia', price: 895000, beds: 4, baths: 4.5, area: 480, lot: 1200, amenities: ['Piscina', 'Seguridad 24/7', 'Terraza'], imgs: ['https://lh3.googleusercontent.com/aida/ALJJyrCJ42VEWzIx2QlMPHXAXuUImmk6cOcC9u3ug6luChwW9YVqM86aW2gwCxPGQI4EVVgKTbvQoBQ8TKdnnR1dJlTc4aDqOmFllQ4-KB8tDiRg3tNXc6lk3YyQmN2Zuoyy94gUgU2I78aLlj8q_813z_Dg_TYQ6mkeO6DkNp44eIrrAuW0khjWwdX2f0k1i2vRAfScMlcUXolWZBg72YMZVKUO2y3hdro6srWM5m9tyNwT-j_2-9jkVlQu2GsVNxY', 'https://lh3.googleusercontent.com/aida/ALJJyrBDoQNXfzsxANKSDOcaSs2fXnw5-lR08mTmDi-ofIuhFV1-MeL7XJ-jdsLd4Diwg8fLQ7dLxbXMVsWfqurs_ICYlt2LNPokm-Kkm2e8k-PY0HG9HvvJkVRy7NmHSvtGgYXezjV8QtvS17_S2H1IdB0k_owZosIuPsDuB73kr95ir6BLlBHCrorPIIjpoEaxUB2rstYtHUuJrLfBlhGQqmplwsy6JOjkX4hVcMYHfrNfDA3g_h05FKlW73honUma'] },
+      { id: 'villa-oliva', name: 'Villa Oliva', location: 'Santa Ana', op: 'venta', type: 'Villa', price: 650000, beds: 3, baths: 3.5, area: 360, lot: 950, amenities: ['Piscina', 'Seguridad 24/7'], imgs: ['https://lh3.googleusercontent.com/aida/ALJJyrCPTvbSXP3TDX8I45QHQHxz6FIL-E68pc0h7XwMTbBQQrNpKKqRr45L54SScez56l02GlfhXrysKXrUp9DnEWddIDXW4YDkAysnfyF1cKiYSiZ034C7wgz_Eowu_HIzpIgdBC7ZXWHxbRap0qqodke8-DnA1wuyW9WDSaftK5YtSplX-Gi0wgh0TZyrU4fG6YApvs3cLhcsc_TBexJLwSZ7bVP1pofPxbBJVMg4JeEssWN6i1Pl3F2EV1Xv9kZLEto', 'https://lh3.googleusercontent.com/aida/ALJJyrDLBc4wtLu9PxVf3IJC8j104jemJtQO1Q416XC9wP6vxDYDvflORAUFZkcN9XT8dW8x3kmbhpxodx5YlBfN3KiVwv8F4d6F_DKUQ30e1b2PjbFmMqAaORy_RmyqzrD7etMGbGoITSIimi1vtxRFN_Veg--gXCCCwO4kqgxDqkStjksyC8o99CWlwuLTruYTFbW8CzQ9xuwKW4Oleggct_w8kXzK4kdP-PQ3m1WH504dBfl1b2xBuCM-Hk6zYj5-bfU'] },
+      { id: 'pacific-residence', name: 'Pacific Residence', location: 'Jacó', op: 'venta', type: 'Residencia', price: 780000, beds: 3, baths: 3, area: 320, lot: 800, amenities: ['Vista al mar', 'Piscina', 'Terraza'], imgs: ['https://lh3.googleusercontent.com/aida/ALJJyrAC8l85iJhsn5wR3bduJFw71qQk1S32ucuOPb-uHYAIXUdsLiDAIotZOui9shLP31LYtuOrs1QUfEeogINj-K0u0HH0Ry0sHjC-tGjxMmJTesKKfQ6YmT_7ae6kxxGS1SQM0gPutevrlboKed96HJ3JMZOT8SjBhLA2qzWV5FUUmBNUuHGrxcOlU89sNt33EYzK0msrhHp-qaDtt1uObGLEPZBhacNnwlGA7_QutEq6pd9QGwf6loteFQ', 'https://lh3.googleusercontent.com/aida/ALJJyrBDoQNXfzsxANKSDOcaSs2fXnw5-lR08mTmDi-ofIuhFV1-MeL7XJ-jdsLd4Diwg8fLQ7dLxbXMVsWfqurs_ICYlt2LNPokm-Kkm2e8k-PY0HG9HvvJkVRy7NmHSvtGgYXezjV8QtvS17_S2H1IdB0k_owZosIuPsDuB73kr95ir6BLlBHCrorPIIjpoEaxUB2rstYtHUuJrLfBlhGQqmplwsy6JOjkX4hVcMYHfrNfDA3g_h05FKlW73honUma'] },
+      { id: 'casa-brisa', name: 'Casa Brisa', location: 'Tamarindo', op: 'venta', type: 'Villa', price: 1250000, beds: 4, baths: 4.5, area: 510, lot: 1600, amenities: ['Vista al mar', 'Piscina', 'Terraza'], imgs: ['https://lh3.googleusercontent.com/aida/ALJJyrCKaVCCNhFgfcs0lyIzrCd6PJozpUupruHbnhvW2e9TLl9AXdQjz4HpOlDHEj3sH_Ip8UUeFzS7ZuAkwQtOmf1pGWzA3b4VwcYlor9eLklaZoyWwp46MnUQ7DYEAuUDDT7nKS--utMDgYp9Q1mOsiESB4sD3OnftjhiFpjxUolkvWwaXJ35wdpofLorpyR7FLOrSYJ9mJxUUHosiD08djkl0QSxiE0M-9ylduNMLoAzjDrU0E1TVhHYV4zzn3BOLlBe2g', 'https://lh3.googleusercontent.com/aida/ALJJyrDLBc4wtLu9PxVf3IJC8j104jemJtQO1Q416XC9wP6vxDYDvflORAUFZkcN9XT8dW8x3kmbhpxodx5YlBfN3KiVwv8F4d6F_DKUQ30e1b2PjbFmMqAaORy_RmyqzrD7etMGbGoITSIimi1vtxRFN_Veg--gXCCCwO4kqgxDqkStjksyC8o99CWlwuLTruYTFbW8CzQ9xuwKW4Oleggct_w8kXzK4kdP-PQ3m1WH504dBfl1b2xBuCM-Hk6zYj5-bfU'] },
+      { id: 'urban-loft', name: 'The Urban Loft', location: 'Rohrmoser', op: 'alquiler', type: 'Apartamento', price: 285000, beds: 2, baths: 2, area: 165, lot: 0, amenities: ['Seguridad 24/7', 'Terraza'], imgs: ['https://lh3.googleusercontent.com/aida/ALJJyrCoNVsGLtyDfAcV_9tF-9Ysb5CV6o_E7Yu7wpKO8EHuX_XikB5f28Z78X68duaY6icDY5jZMJUPvQ0j3pVDDyhwhQtPuaiDIbsxAlYctADgrkhNanAdoegjfCvp00sCoDVCXnHUrljaKcs2atVX8B-KfHhQ46JOHpNfPCICN2sh9ssBU0bdkoVRZpqPDxZx4oSHhpl7fISGqtEZ52pwWHcnAyC1FO8HUfb7fvpKfBSQ1yr9pyZ7HNpSrync0RehcYJ6dw', 'https://lh3.googleusercontent.com/aida/ALJJyrBDoQNXfzsxANKSDOcaSs2fXnw5-lR08mTmDi-ofIuhFV1-MeL7XJ-jdsLd4Diwg8fLQ7dLxbXMVsWfqurs_ICYlt2LNPokm-Kkm2e8k-PY0HG9HvvJkVRy7NmHSvtGgYXezjV8QtvS17_S2H1IdB0k_owZosIuPsDuB73kr95ir6BLlBHCrorPIIjpoEaxUB2rstYtHUuJrLfBlhGQqmplwsy6JOjkX4hVcMYHfrNfDA3g_h05FKlW73honUma'] },
+      { id: 'canopy-estate', name: 'Canopy Estate', location: 'Nosara', op: 'venta', type: 'Villa', price: 1450000, beds: 5, baths: 5.5, area: 640, lot: 3800, amenities: ['Vista al mar', 'Piscina', 'Terraza'], imgs: ['https://lh3.googleusercontent.com/aida/ALJJyrCY553lRdoVnj_552shJBTnkuYL3StJz3m6O3gjMZ-b1JN5gbVsnpcOsmi87TJ0Zxyp_MdwNLuq23kuaABJRLlZC_U_0kOnLDJ55CCaWVeN-Tl6XvDa99zr7CPXATIu5DPGC7ghboXzQ4W4W34QaiWOipRtZOpHXqmLm5HBX6qyaoRn8KIhxN0NIOucY7I-xuMrDxoE9vcFD7Q8ZiU5_FYH29IckeOKSKqt6Zx6hZPTwkRnvBjCY8jM4QyqQA', 'https://lh3.googleusercontent.com/aida/ALJJyrDLBc4wtLu9PxVf3IJC8j104jemJtQO1Q416XC9wP6vxDYDvflORAUFZkcN9XT8dW8x3kmbhpxodx5YlBfN3KiVwv8F4d6F_DKUQ30e1b2PjbFmMqAaORy_RmyqzrD7etMGbGoITSIimi1vtxRFN_Veg--gXCCCwO4kqgxDqkStjksyC8o99CWlwuLTruYTFbW8CzQ9xuwKW4Oleggct_w8kXzK4kdP-PQ3m1WH504dBfl1b2xBuCM-Hk6zYj5-bfU'] }
+    ];
+
+    let savedIds = ['casa-horizonte', 'canopy-estate'];
+    try {
+      const stored = localStorage.getItem('terra_saved_ids');
+      if (stored) savedIds = JSON.parse(stored);
+    } catch (e) {}
+
+    let activeAmenity = '';
+    let viewMode = 'grid';
+
+    function formatPrice(p) {
+      return '$' + p.toLocaleString('en-US') + ' USD';
+    }
+
+    function render() {
+      const op = document.getElementById('f-op').value;
+      const loc = document.getElementById('f-loc').value;
+      const type = document.getElementById('f-type').value;
+      const maxPrice = Number(document.getElementById('f-price').value);
+      const minBeds = Number(document.getElementById('f-beds').value);
+      const sort = document.getElementById('f-sort').value;
+
+      let filtered = PROPERTIES.filter(p => {
+        if (op !== 'all' && p.op !== op) return false;
+        if (loc !== 'all' && p.location !== loc) return false;
+        if (type !== 'all' && p.type !== type) return false;
+        if (p.price > maxPrice) return false;
+        if (p.beds < minBeds) return false;
+        if (activeAmenity && !p.amenities.includes(activeAmenity)) return false;
+        return true;
+      });
+
+      if (sort === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+      if (sort === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+      if (sort === 'area-desc') filtered.sort((a, b) => b.area - a.area);
+
+      document.getElementById('results-counter').textContent = `Mostrando ${filtered.length} ${filtered.length === 1 ? 'propiedad' : 'propiedades'}`;
+      document.getElementById('fav-count').textContent = savedIds.length;
+
+      const container = document.getElementById('properties-container');
+      const mapContainer = document.getElementById('map-view-container');
+      const empty = document.getElementById('empty-state');
+
+      if (filtered.length === 0) {
+        container.classList.add('hidden');
+        mapContainer.classList.add('hidden');
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+
+      if (viewMode === 'map') {
+        container.classList.add('hidden');
+        mapContainer.classList.remove('hidden');
+        document.getElementById('map-list-column').innerHTML = filtered.map(p => `
+          <div class="bg-pure-white border border-stone p-gutter-md flex gap-gutter-md items-center">
+            <img src="${p.imgs[0]}" alt="${p.name}" class="w-24 h-20 object-cover">
+            <div class="flex-1 min-w-0">
+              <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">${p.location}</span>
+              <h3 class="font-headline text-headline-sm text-charcoal truncate">${p.name}</h3>
+              <p class="font-body text-body-sm font-medium text-charcoal tabular-nums">${formatPrice(p.price)}</p>
+            </div>
+          </div>
+        `).join('');
+      } else {
+        mapContainer.classList.add('hidden');
+        container.classList.remove('hidden');
+        container.className = viewMode === 'list'
+          ? 'flex flex-col gap-gutter-lg'
+          : 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl';
+
+        container.innerHTML = filtered.map(p => {
+          const isSaved = savedIds.includes(p.id);
+          const isList = viewMode === 'list';
+          return `
+            <article data-component-id="card-outlined" data-component-type="card" data-component-variant="outlined" class="group bg-pure-white border border-stone flex ${isList ? 'flex-col md:flex-row' : 'flex-col'}">
+              <div class="relative ${isList ? 'md:w-80 shrink-0' : ''} aspect-[4/3] overflow-hidden bg-light-surface-container">
+                <img src="${p.imgs[0]}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-image-reveal group-hover:scale-105">
+                <span class="absolute top-gutter-md left-gutter-md bg-warm-ivory text-charcoal px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest">${p.op === 'venta' ? 'En Venta' : 'Alquiler'}</span>
+                <button type="button" data-fav="${p.id}" aria-label="Guardar en favoritos" class="fav-btn absolute top-gutter-md right-gutter-md w-9 h-9 bg-pure-white/95 border border-stone rounded-sm flex items-center justify-center text-charcoal hover:border-charcoal">
+                  <i data-lucide="heart" class="w-4 h-4 ${isSaved ? 'fill-charcoal text-charcoal' : ''}" stroke-width="1.5"></i>
+                </button>
+              </div>
+              <div class="p-card-padding flex flex-col gap-gutter-md flex-1 justify-between">
+                <div>
+                  <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-xs">${p.location} · ${p.type}</span>
+                  <h2 class="font-headline text-headline-sm text-charcoal mb-gutter-xs">${p.name}</h2>
+                  <p class="font-body text-body-md font-medium text-charcoal tabular-nums">${formatPrice(p.price)}</p>
+                </div>
+                <div class="pt-gutter-md border-t border-stone flex items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+                  <span class="font-body text-body-sm tabular-nums">${p.beds} Hab · ${p.baths} B · ${p.area} m²</span>
+                  <a href="#catalogue" class="inline-flex items-center gap-gutter-xs font-label text-label-sm uppercase tracking-widest text-charcoal hover:text-light-tertiary">
+                    <span>Explorar</span><i data-lucide="arrow-up-right" class="w-3.5 h-3.5" stroke-width="1.5"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+      lucide.createIcons();
+      document.querySelectorAll('.fav-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-fav');
+          savedIds = savedIds.includes(id) ? savedIds.filter(x => x !== id) : [...savedIds, id];
+          try { localStorage.setItem('terra_saved_ids', JSON.stringify(savedIds)); } catch (e) {}
+          render();
+        });
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      ['f-op', 'f-loc', 'f-type', 'f-price', 'f-beds', 'f-sort'].forEach(id => {
+        document.getElementById(id).addEventListener('change', render);
+      });
+      document.querySelectorAll('.amenity-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const val = chip.getAttribute('data-amenity');
+          activeAmenity = activeAmenity === val ? '' : val;
+          document.querySelectorAll('.amenity-chip').forEach(c => {
+            c.classList.toggle('bg-charcoal', c.getAttribute('data-amenity') === activeAmenity);
+            c.classList.toggle('text-pure-white', c.getAttribute('data-amenity') === activeAmenity);
+          });
+          render();
+        });
+      });
+      const resetAll = () => {
+        document.getElementById('f-op').value = 'all';
+        document.getElementById('f-loc').value = 'all';
+        document.getElementById('f-type').value = 'all';
+        document.getElementById('f-price').value = '9999999';
+        document.getElementById('f-beds').value = '0';
+        activeAmenity = '';
+        document.querySelectorAll('.amenity-chip').forEach(c => c.classList.remove('bg-charcoal', 'text-pure-white'));
+        render();
+      };
+      document.getElementById('clear-filters-btn').addEventListener('click', resetAll);
+      document.getElementById('empty-reset-btn').addEventListener('click', resetAll);
+      document.getElementById('simulate-loading-btn').addEventListener('click', () => {
+        document.getElementById('loading-state').classList.remove('hidden');
+        document.getElementById('properties-container').classList.add('hidden');
+        setTimeout(() => {
+          document.getElementById('loading-state').classList.add('hidden');
+          render();
+        }, 700);
+      });
+
+      const setView = (mode) => {
+        viewMode = mode;
+        ['grid', 'list', 'map'].forEach(m => {
+          const b = document.getElementById(`view-${m}-btn`);
+          b.className = m === mode
+            ? 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest'
+            : 'inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm bg-pure-white border border-stone text-charcoal rounded-sm font-label text-label-sm uppercase tracking-widest hover:border-charcoal';
+        });
+        render();
+      };
+      document.getElementById('view-grid-btn').addEventListener('click', () => setView('grid'));
+      document.getElementById('view-list-btn').addEventListener('click', () => setView('list'));
+      document.getElementById('view-map-btn').addEventListener('click', () => setView('map'));
+
+      document.querySelectorAll('.map-pin').forEach(pin => {
+        pin.addEventListener('click', () => {
+          const p = PROPERTIES.find(x => x.id === pin.getAttribute('data-prop-id'));
+          if (!p) return;
+          document.getElementById('map-preview-img').src = p.imgs[0];
+          document.getElementById('map-preview-loc').textContent = p.location;
+          document.getElementById('map-preview-title').textContent = p.name;
+          document.getElementById('map-preview-meta').textContent = `${formatPrice(p.price)} · ${p.beds} Hab · ${p.area} m²`;
+        });
+      });
+
+      render();
+    });
+  </script>
+
+
+</body></html>

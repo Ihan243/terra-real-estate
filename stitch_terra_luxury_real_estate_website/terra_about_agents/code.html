@@ -1,0 +1,260 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Nosotros y Equipo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="sticky top-0 z-50 bg-warm-ivory border-b border-stone">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="flex items-baseline gap-gutter-sm">
+        <span class="font-label text-label-lg uppercase tracking-widest text-charcoal font-semibold">TERRA</span>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary hidden xl:inline">Real Estate</span>
+      </a>
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Inicio</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Propiedades</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Ubicaciones</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal pb-gutter-xs">Nosotros</a>
+        <a href="#agents" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Agentes</a>
+      </nav>
+      <a href="#agents" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm uppercase tracking-widest">Conocer al equipo</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-section-lg flex flex-col gap-section-lg">
+    <!-- Philosophy & History -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start border-b border-stone pb-section-sm">
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Historia &amp; Filosofía · Agencia Ficticia</span>
+        <h1 class="font-display text-display-md-mobile md:text-display-lg text-charcoal text-balance">Arquitectura, territorio y criterio humano.</h1>
+      </div>
+      <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+          Fundada como un estudio boutique de asesoría residencial en San José y Guanacaste, TERRA nace de la convicción de que una propiedad extraordinaria se mide por la calidad de su luz, sus materiales y su respeto por el entorno.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-stone">
+          <div>
+            <h2 class="font-headline text-headline-sm text-charcoal">Discreción</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Procesos privados y atención directa.</p>
+          </div>
+          <div>
+            <h2 class="font-headline text-headline-sm text-charcoal">Curaduría</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Portafolio selecto, nunca masivo.</p>
+          </div>
+          <div>
+            <h2 class="font-headline text-headline-sm text-charcoal">Rigor</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Acompañamiento técnico y legal claro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Fictional Agents -->
+    <section id="agents">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div>
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-xs">Equipo Directivo · Perfiles Demostrativos</span>
+          <h2 class="font-headline text-headline-lg text-charcoal">Nuestros Asesores</h2>
+        </div>
+        <span class="font-body text-body-sm text-light-on-surface-variant">Perfiles ficticios sin credenciales reales</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrC8oSOmbLskrM9taf3u9s0N0Yu-QeQ_r_FHAcnttsa-bqCc8irreibVe3C9Oq0DLNNYmb1lM-0N1F-y5KGFQJsIGQmD7gdqR-qet_mOBLC-1GXiQgWGXsgFkPpOW02t3AGRSJUBVcqOWzMoTMH6nLGtzuVE1iZjXt7xRGdzW983WevzfT0D-XsRSmahGipnegP4axPhGiZjKu3muq_c4iERF7OmtUfT2eNakP0SBKbMh1RBwIDm3Q" alt="Valeria Mendoza" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Socia Directora · Valle Central</span>
+            <h3 class="font-headline text-headline-md text-charcoal">Valeria Mendoza</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Especializada en residencias contemporáneas en Escazú y Rohrmoser. Idiomas: Español, Inglés.</p>
+            <p class="font-body text-body-sm text-charcoal pt-gutter-xs border-t border-stone">Propiedades asociadas: Casa Horizonte, The Urban Loft</p>
+          </div>
+        </article>
+
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBBKP5YZXOLsinknpA-R4DKeb6GzncxYffVEOgHGtp8UErmN8buIgj0MYisUkBEp_e0R2h3902vmN1AOtc7JzHN1zdkjbbk8GbPkWc16TIxaSYL2fCW2AVFr7pQRUNBQwslSgj3FIzSEJmL4oMQqVUhTUFGerP3xrfSB-b0TXFdhp31RYvZ5n1ofryz8BZ4oNlC0G-vE0zXeU7Peb2d7-wpcb2airYFB-97EtZpqyGH8CS_fZM" alt="Mateo Solís" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Asesor Senior · Arquitectura Sostenible</span>
+            <h3 class="font-headline text-headline-md text-charcoal">Mateo Solís</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Enfocado en villas de bajo impacto en Santa Ana y Nosara. Idiomas: Español, Inglés, Francés.</p>
+            <p class="font-body text-body-sm text-charcoal pt-gutter-xs border-t border-stone">Propiedades asociadas: Villa Oliva, Canopy Estate</p>
+          </div>
+        </article>
+
+        <article class="bg-pure-white border border-stone flex flex-col">
+          <div class="aspect-[3/4] overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/ALJJyrDbXTg0WCMda4Kg41bwpNHsQepmVbKEBMOgift1nqZPuTcmvtAuZh9s21JXWX0HcCoCPrW677XoODRm-LO-6An96AIG1C6jhX_vMAPgL0Tft248uJgcYW4y4iW90Y8X4wBJTxzUUxH55_Lip__DomHOQZidSKO3PI_GWgaTvGTpl7HNsYQMVhrXWuIp64umi9GkPbgcuLE-r8vnOTCZjXgxQPZiD5ukFCneMy2X2XNQ92GjgXY" alt="Camila Rojas" class="w-full h-full object-cover"></div>
+          <div class="p-card-padding flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Asesora Costera · Pacífico</span>
+            <h3 class="font-headline text-headline-md text-charcoal">Camila Rojas</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Asesoría patrimonial para compradores internacionales en Tamarindo y Jacó. Idiomas: Español, Inglés.</p>
+            <p class="font-body text-body-sm text-charcoal pt-gutter-xs border-t border-stone">Propiedades asociadas: Casa Brisa, Pacific Residence</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-warm-ivory py-section-sm border-t border-pure-white/10">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg uppercase tracking-widest text-pure-white">TERRA — Real Estate</span>
+        <span class="font-body text-body-sm text-warm-ivory/80">Designed &amp; Developed by AB Studio · Concept website — Demonstration project.</span>
+      </div>
+      <span class="font-label text-label-sm uppercase tracking-widest text-warm-ivory/80">Perfiles Demostrativos</span>
+    </div>
+  </footer>
+
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+
+
+</body></html>

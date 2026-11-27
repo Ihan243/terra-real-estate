@@ -1,0 +1,8 @@
+qa/
+scripts/qa.mjs
+stitch_terra_luxury_real_estate_website/
+.git/
+node_modules/
+.next/
+*.tsbuildinfo
+.env*

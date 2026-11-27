@@ -1,0 +1,62 @@
+[
+  {
+    "description": "Ubicada en las colinas altas de Escazú, Casa Horizonte combina volúmenes en concreto expuesto con celosías de teca certificada y ventanales piso a techo hacia el Valle Central.",
+    "agent": "Valeria Mendoza",
+    "images": [
+      "/media/dda5f2d41b68.webp",
+      "/media/93376e8bb1f1.webp",
+      "/media/aee7765c2ab4.webp",
+      "/media/48f90dea76a4.webp"
+    ]
+  },
+  {
+    "description": "Diseñada alrededor de un patio central con olivos y espejos de agua, Villa Oliva privilegia la ventilación cruzada, la luz natural y la vida interior-exterior.",
+    "agent": "Mateo Solís",
+    "images": [
+      "/media/48f90dea76a4.webp",
+      "/media/aee7765c2ab4.webp",
+      "/media/93376e8bb1f1.webp",
+      "/media/dda5f2d41b68.webp"
+    ]
+  },
+  {
+    "description": "A minutos de la costa del Pacífico Central, esta residencia elevada ofrece vistas panorámicas al océano y terrazas protegidas del sol tropical.",
+    "agent": "Camila Rojas",
+    "images": [
+      "/media/aab4bcd18f13.webp",
+      "/media/93376e8bb1f1.webp",
+      "/media/343d3a2694f2.webp",
+      "/media/aee7765c2ab4.webp"
+    ]
+  },
+  {
+    "description": "Arquitectura costera contemporánea en piedra caliza y cedro amargo, pensada para disfrutar los atardeceres de Guanacaste con total privacidad.",
+    "agent": "Camila Rojas",
+    "images": [
+      "/media/02d3405a9d85.webp",
+      "/media/aee7765c2ab4.webp",
+      "/media/0b64ff95f26d.webp",
+      "/media/93376e8bb1f1.webp"
+    ]
+  },
+  {
+    "description": "Loft arquitectónico frente al Parque La Sabana con doble altura, carpintería en roble y vistas despejadas hacia las montañas de Escazú.",
+    "agent": "Valeria Mendoza",
+    "images": [
+      "/media/75fbd9d0a25e.webp",
+      "/media/93376e8bb1f1.webp",
+      "/media/aee7765c2ab4.webp",
+      "/media/dda5f2d41b68.webp"
+    ]
+  },
+  {
+    "description": "Suspendida entre la copa de los árboles en Nosara, Canopy Estate integra pabellones de teca y acero ligero con cero impacto en la topografía natural.",
+    "agent": "Mateo Solís",
+    "images": [
+      "/media/87946cc385d8.webp",
+      "/media/0b64ff95f26d.webp",
+      "/media/93376e8bb1f1.webp",
+      "/media/aee7765c2ab4.webp"
+    ]
+  }
+]

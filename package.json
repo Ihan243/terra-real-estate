@@ -1,0 +1,35 @@
+{
+  "name": "terra-real-estate",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src app",
+    "typecheck": "tsc --noEmit",
+    "qa": "node scripts/qa.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0",
+    "lucide-react": "1.81.0",
+    "@fontsource-variable/manrope": "5.3.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/cormorant-garamond": "5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.4.6",
+    "playwright": "1.65.1",
+    "lighthouse": "13.6.0",
+    "sharp": "0.35.5"
+  }
+}

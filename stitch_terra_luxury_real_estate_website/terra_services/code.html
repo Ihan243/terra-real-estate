@@ -1,0 +1,301 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Servicios Inmobiliarios</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[1024px] antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="sticky top-0 z-50 bg-warm-ivory border-b border-stone">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="#top" class="flex items-baseline gap-gutter-sm">
+        <span class="font-label text-label-lg uppercase tracking-widest text-charcoal font-semibold">TERRA</span>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary hidden xl:inline">Real Estate</span>
+      </a>
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Inicio</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Propiedades</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Ubicaciones</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-charcoal border-b border-charcoal pb-gutter-xs">Servicios</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Nosotros</a>
+        <a href="#top" class="font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant hover:text-charcoal">Contacto</a>
+      </nav>
+      <a href="#services-interactive" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm uppercase tracking-widest">Solicitar asesoría</a>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop py-section-lg">
+    <header class="border-b border-stone pb-gutter-xl mb-section-sm">
+      <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-sm">Práctica Inmobiliaria Boutique</span>
+      <h1 class="font-display text-display-md-mobile md:text-display-lg text-charcoal text-balance max-w-3xl">Servicios diseñados para cada etapa del habitar.</h1>
+    </header>
+
+    <section id="services-interactive" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Interactive Numbered List -->
+      <div class="lg:col-span-7 divide-y divide-stone border-t border-b border-stone">
+        <button type="button" data-idx="0" class="svc-row w-full text-left py-gutter-lg flex items-start justify-between gap-gutter-md group">
+          <div class="flex gap-gutter-lg items-baseline">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">01</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal group-hover:text-light-tertiary transition-colors">Compra de propiedades</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Búsqueda privada, acceso a inventario fuera de mercado y análisis arquitectónico.</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-charcoal shrink-0 mt-1" stroke-width="1.5"></i>
+        </button>
+
+        <button type="button" data-idx="1" class="svc-row w-full text-left py-gutter-lg flex items-start justify-between gap-gutter-md group">
+          <div class="flex gap-gutter-lg items-baseline">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">02</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal group-hover:text-light-tertiary transition-colors">Venta de propiedades</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Valoración estratégica, producción audiovisual cinematográfica y red internacional de compradores.</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-charcoal shrink-0 mt-1" stroke-width="1.5"></i>
+        </button>
+
+        <button type="button" data-idx="2" class="svc-row w-full text-left py-gutter-lg flex items-start justify-between gap-gutter-md group">
+          <div class="flex gap-gutter-lg items-baseline">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">03</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal group-hover:text-light-tertiary transition-colors">Alquileres residenciales</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Curaduría de residencias y villas para estancias ejecutivas o de temporada en Costa Rica.</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-charcoal shrink-0 mt-1" stroke-width="1.5"></i>
+        </button>
+
+        <button type="button" data-idx="3" class="svc-row w-full text-left py-gutter-lg flex items-start justify-between gap-gutter-md group">
+          <div class="flex gap-gutter-lg items-baseline">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">04</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal group-hover:text-light-tertiary transition-colors">Asesoría inmobiliaria</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Evaluación de terrenos, potencial constructivo y rentabilidad patrimonial.</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-charcoal shrink-0 mt-1" stroke-width="1.5"></i>
+        </button>
+
+        <button type="button" data-idx="4" class="svc-row w-full text-left py-gutter-lg flex items-start justify-between gap-gutter-md group">
+          <div class="flex gap-gutter-lg items-baseline">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">05</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal group-hover:text-light-tertiary transition-colors">Comercialización de propiedades</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Dirección de arte, narrativa editorial y lanzamiento discreto de desarrollos boutique.</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-charcoal shrink-0 mt-1" stroke-width="1.5"></i>
+        </button>
+
+        <button type="button" data-idx="5" class="svc-row w-full text-left py-gutter-lg flex items-start justify-between gap-gutter-md group">
+          <div class="flex gap-gutter-lg items-baseline">
+            <span class="font-label text-label-sm text-light-secondary tabular-nums">06</span>
+            <div>
+              <h2 class="font-headline text-headline-md text-charcoal group-hover:text-light-tertiary transition-colors">Acompañamiento durante el proceso</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs">Coordinación integral con notarías, inspecciones técnicas y entrega final de llaves.</p>
+            </div>
+          </div>
+          <i data-lucide="arrow-up-right" class="w-5 h-5 text-charcoal shrink-0 mt-1" stroke-width="1.5"></i>
+        </button>
+      </div>
+
+      <!-- Dynamic Visual Preview Panel -->
+      <aside class="lg:col-span-5 lg:sticky lg:top-28 bg-pure-white border border-stone p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="aspect-[4/3] overflow-hidden border border-stone">
+          <img id="svc-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBDoQNXfzsxANKSDOcaSs2fXnw5-lR08mTmDi-ofIuhFV1-MeL7XJ-jdsLd4Diwg8fLQ7dLxbXMVsWfqurs_ICYlt2LNPokm-Kkm2e8k-PY0HG9HvvJkVRy7NmHSvtGgYXezjV8QtvS17_S2H1IdB0k_owZosIuPsDuB73kr95ir6BLlBHCrorPIIjpoEaxUB2rstYtHUuJrLfBlhGQqmplwsy6JOjkX4hVcMYHfrNfDA3g_h05FKlW73honUma" alt="Servicio TERRA" class="w-full h-full object-cover">
+        </div>
+        <span id="svc-tag" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">01 · Compra de propiedades</span>
+        <p id="svc-detail" class="font-body text-body-md text-charcoal text-pretty">
+          Representamos exclusivamente los intereses del comprador desde la primera visita hasta la firma registral.
+        </p>
+        <a href="#top" class="w-full py-gutter-md bg-charcoal text-pure-white rounded-sm text-center font-label text-label-sm uppercase tracking-widest hover:bg-light-primary-container transition-colors">
+          Conversar con un asesor
+        </a>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="bg-charcoal text-warm-ivory py-section-sm border-t border-pure-white/10">
+    <div class="max-w-[1440px] mx-auto px-page-margin-mobile md:px-page-margin-desktop flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-lg uppercase tracking-widest text-pure-white">TERRA — Real Estate</span>
+        <span class="font-body text-body-sm text-warm-ivory/80">Designed &amp; Developed by AB Studio · Concept website — Demonstration project.</span>
+      </div>
+      <span class="font-label text-label-sm uppercase tracking-widest text-warm-ivory/80">Servicios Boutique</span>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="20679aa0db0418bc===../../images/interior_living_warm.jpg|||8db4f15fa00fb757===../../images/prop_casa_horizonte.jpg|||a2c9073a3a32198e===../../images/prop_penthouse_rohrmoser.jpg|||8d89829ae8d8b368===../../images/loc_papagayo_coast.jpg|||51ca1fa84ad1a9ea===../../images/prop_casa_brisa_tamarindo.jpg|||9ae9af4135107b33===../../images/interior_kitchen_stone.jpg">
+    const SVC_DATA = [
+      ['https://lh3.googleusercontent.com/aida/ALJJyrBDoQNXfzsxANKSDOcaSs2fXnw5-lR08mTmDi-ofIuhFV1-MeL7XJ-jdsLd4Diwg8fLQ7dLxbXMVsWfqurs_ICYlt2LNPokm-Kkm2e8k-PY0HG9HvvJkVRy7NmHSvtGgYXezjV8QtvS17_S2H1IdB0k_owZosIuPsDuB73kr95ir6BLlBHCrorPIIjpoEaxUB2rstYtHUuJrLfBlhGQqmplwsy6JOjkX4hVcMYHfrNfDA3g_h05FKlW73honUma', '01 · Compra de propiedades', 'Representamos exclusivamente los intereses del comprador desde la primera visita hasta la firma registral.'],
+      ['https://lh3.googleusercontent.com/aida/ALJJyrCJ42VEWzIx2QlMPHXAXuUImmk6cOcC9u3ug6luChwW9YVqM86aW2gwCxPGQI4EVVgKTbvQoBQ8TKdnnR1dJlTc4aDqOmFllQ4-KB8tDiRg3tNXc6lk3YyQmN2Zuoyy94gUgU2I78aLlj8q_813z_Dg_TYQ6mkeO6DkNp44eIrrAuW0khjWwdX2f0k1i2vRAfScMlcUXolWZBg72YMZVKUO2y3hdro6srWM5m9tyNwT-j_2-9jkVlQu2GsVNxY', '02 · Venta de propiedades', 'Presentamos cada residencia como una obra editorial ante compradores calificados locales e internacionales.'],
+      ['https://lh3.googleusercontent.com/aida/ALJJyrCoNVsGLtyDfAcV_9tF-9Ysb5CV6o_E7Yu7wpKO8EHuX_XikB5f28Z78X68duaY6icDY5jZMJUPvQ0j3pVDDyhwhQtPuaiDIbsxAlYctADgrkhNanAdoegjfCvp00sCoDVCXnHUrljaKcs2atVX8B-KfHhQ46JOHpNfPCICN2sh9ssBU0bdkoVRZpqPDxZx4oSHhpl7fISGqtEZ52pwWHcnAyC1FO8HUfb7fvpKfBSQ1yr9pyZ7HNpSrync0RehcYJ6dw', '03 · Alquileres residenciales', 'Contratos claros y propiedades listas para habitar en las zonas más cotizadas del país.'],
+      ['https://lh3.googleusercontent.com/aida/ALJJyrC2FcF54KJGedhdLvYv5hIQlsvr8n2m2R72j9JVYxu1egBEMXkXxaS2Jm1wG9hmUNCQyNYHvvtqMLM_KkpcK6Mb5xNo_Tdq0kzVJ90FamvhJ4kE5jdU0LC6SKSQHMXUh1unrRAA1LINNTeIkgR4aBTs8EMZ8nlI3qIXYxab1HrosnSMhW_U4DtR024wSN8SgXLijMeaPWxXoFNJUwzUokjNKiioQWlwBEGPHLY8nlX2CEeZc-YvvflWMo8s0Q', '04 · Asesoría inmobiliaria', 'Criterio arquitectónico y financiero para decisiones patrimoniales de largo plazo.'],
+      ['https://lh3.googleusercontent.com/aida/ALJJyrCKaVCCNhFgfcs0lyIzrCd6PJozpUupruHbnhvW2e9TLl9AXdQjz4HpOlDHEj3sH_Ip8UUeFzS7ZuAkwQtOmf1pGWzA3b4VwcYlor9eLklaZoyWwp46MnUQ7DYEAuUDDT7nKS--utMDgYp9Q1mOsiESB4sD3OnftjhiFpjxUolkvWwaXJ35wdpofLorpyR7FLOrSYJ9mJxUUHosiD08djkl0QSxiE0M-9ylduNMLoAzjDrU0E1TVhHYV4zzn3BOLlBe2g', '05 · Comercialización', 'Estrategia visual, dossier privado y posicionamiento selectivo sin sobreexposición.'],
+      ['https://lh3.googleusercontent.com/aida/ALJJyrDLBc4wtLu9PxVf3IJC8j104jemJtQO1Q416XC9wP6vxDYDvflORAUFZkcN9XT8dW8x3kmbhpxodx5YlBfN3KiVwv8F4d6F_DKUQ30e1b2PjbFmMqAaORy_RmyqzrD7etMGbGoITSIimi1vtxRFN_Veg--gXCCCwO4kqgxDqkStjksyC8o99CWlwuLTruYTFbW8CzQ9xuwKW4Oleggct_w8kXzK4kdP-PQ3m1WH504dBfl1b2xBuCM-Hk6zYj5-bfU', '06 · Acompañamiento integral', 'Un único punto de contacto para coordinar debida diligencia, avalúos y cierre.']
+    ];
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      document.querySelectorAll('.svc-row').forEach(row => {
+        row.addEventListener('click', () => {
+          const [img, tag, desc] = SVC_DATA[Number(row.getAttribute('data-idx'))];
+          document.getElementById('svc-img').src = img;
+          document.getElementById('svc-tag').textContent = tag;
+          document.getElementById('svc-detail').textContent = desc;
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

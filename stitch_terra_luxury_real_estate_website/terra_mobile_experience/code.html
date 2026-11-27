@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Mobile Experience (390px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[884px] antialiased" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Mobile Sticky Header -->
+  <header class="sticky top-0 z-50 bg-warm-ivory border-b border-stone px-page-margin-mobile h-16 flex items-center justify-between">
+    <span class="font-label text-label-md uppercase tracking-widest text-charcoal font-semibold" data-design-text-token="label-md">TERRA</span>
+    <div class="flex items-center gap-gutter-sm">
+      <button id="mobile-lang-btn" type="button" class="px-gutter-sm py-gutter-xs border border-stone rounded-sm font-label text-label-sm uppercase tracking-widest text-charcoal" data-design-text-token="label-sm">ES/EN</button>
+      <button id="mobile-menu-btn" type="button" aria-label="Abrir menú" class="w-10 h-10 flex items-center justify-center border border-stone rounded-sm text-charcoal">
+        <i data-lucide="menu" class="w-5 h-5" stroke-width="1.5"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (Toggleable) -->
+  <nav id="mobile-drawer" class="hidden bg-charcoal text-warm-ivory px-page-margin-mobile py-gutter-xl border-b border-stone">
+    <ul class="flex flex-col gap-gutter-md font-headline text-headline-sm">
+      <li><a href="#m-hero" class="block py-gutter-xs border-b border-pure-white/10">Inicio</a></li>
+      <li><a href="#m-featured" class="block py-gutter-xs border-b border-pure-white/10">Propiedades</a></li>
+      <li><a href="#m-cta" class="block py-gutter-xs">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Mobile Hero -->
+  <section id="m-hero" class="relative min-h-[540px] flex flex-col justify-end bg-charcoal overflow-hidden">
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDT1pqspGXKjDZPgBODxUt5kldlHMTg1ZsR0owNcGmJGMnM3Y_lAlE1_ywq3kRCoNlNjx_ypQiLKZT5ndPVkHWK-itl_LsA1vuswXPGMtKOASOaJITY4r-HoLLreaqLmG9est5FqSlJwXwF77iNlVpG3wU-puouJFH4T0bEljRy-IJssLgDVlOAKE1DRwbNkVVM-2THI1HFZI-5KKCBxtu6MzA_W3M5sdKTMGNIGM8xuijNwCN_i0WnhWAq" alt="Villa contemporánea en Nosara, Costa Rica" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-t from-charcoal/90 via-charcoal/45 to-charcoal/25"></div>
+    <div class="relative z-10 px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-md">
+      <span class="font-label text-label-sm uppercase tracking-widest text-dark-tertiary" data-design-text-token="label-sm">Nosara, Guanacaste</span>
+      <h1 class="font-display text-display-lg-mobile text-pure-white text-balance" data-design-text-token="display-lg-mobile">
+        Encuentra tu lugar en lo extraordinario.
+      </h1>
+      <p class="font-body text-body-sm text-warm-ivory text-pretty" data-design-text-token="body-sm">
+        Arquitectura contemporánea, villas costeras y terrenos excepcionales en Costa Rica.
+      </p>
+      <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+        <a href="#m-featured" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-md bg-warm-ivory text-charcoal rounded-sm font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">
+          <span>Explorar propiedades</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4" stroke-width="1.5"></i>
+        </a>
+        <a href="#m-cta" class="w-full inline-flex items-center justify-center py-gutter-md border border-pure-white/50 text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest" data-design-text-token="label-sm">
+          Contactar asesor
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mobile Stacked Property Search -->
+  <section class="px-page-margin-mobile py-gutter-xl bg-pure-white border-b border-stone">
+    <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-md" data-design-text-token="label-sm">Buscador Rápido</span>
+    <div class="flex flex-col gap-gutter-sm">
+      <select class="w-full px-gutter-md py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal">
+        <option>En Venta</option>
+        <option>En Alquiler</option>
+      </select>
+      <select class="w-full px-gutter-md py-gutter-sm bg-warm-ivory border border-stone rounded-sm font-body text-body-sm text-charcoal">
+        <option>Todas las ubicaciones</option>
+        <option>Escazú</option>
+        <option>Santa Ana</option>
+        <option>Nosara</option>
+        <option>Papagayo</option>
+      </select>
+      <button type="button" class="w-full py-gutter-md bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest inline-flex items-center justify-center gap-gutter-xs">
+        <i data-lucide="search" class="w-4 h-4" stroke-width="1.5"></i>
+        <span>Buscar</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Mobile Featured Properties -->
+  <section id="m-featured" class="px-page-margin-mobile py-section-sm flex flex-col gap-gutter-lg">
+    <div>
+      <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary block mb-gutter-xs" data-design-text-token="label-sm">Demostración · Selección</span>
+      <h2 class="font-headline text-headline-lg-mobile text-charcoal" data-design-text-token="headline-lg-mobile">Propiedades Destacadas</h2>
+    </div>
+
+    <article class="bg-pure-white border border-stone flex flex-col">
+      <div class="relative aspect-[4/3] overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ42VEWzIx2QlMPHXAXuUImmk6cOcC9u3ug6luChwW9YVqM86aW2gwCxPGQI4EVVgKTbvQoBQ8TKdnnR1dJlTc4aDqOmFllQ4-KB8tDiRg3tNXc6lk3YyQmN2Zuoyy94gUgU2I78aLlj8q_813z_Dg_TYQ6mkeO6DkNp44eIrrAuW0khjWwdX2f0k1i2vRAfScMlcUXolWZBg72YMZVKUO2y3hdro6srWM5m9tyNwT-j_2-9jkVlQu2GsVNxY" alt="Casa Horizonte" class="w-full h-full object-cover">
+        <span class="absolute top-gutter-sm left-gutter-sm bg-warm-ivory text-charcoal px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest">En Venta</span>
+      </div>
+      <div class="p-gutter-md flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Santa Ana, San José</span>
+        <h3 class="font-headline text-headline-sm text-charcoal">Casa Horizonte</h3>
+        <p class="font-body text-body-md font-medium text-charcoal tabular-nums">$2,450,000 USD</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant pt-gutter-xs border-t border-stone tabular-nums">4 Hab · 4.5 Baños · 620 m²</p>
+      </div>
+    </article>
+
+    <article class="bg-pure-white border border-stone flex flex-col">
+      <div class="relative aspect-[4/3] overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAC8l85iJhsn5wR3bduJFw71qQk1S32ucuOPb-uHYAIXUdsLiDAIotZOui9shLP31LYtuOrs1QUfEeogINj-K0u0HH0Ry0sHjC-tGjxMmJTesKKfQ6YmT_7ae6kxxGS1SQM0gPutevrlboKed96HJ3JMZOT8SjBhLA2qzWV5FUUmBNUuHGrxcOlU89sNt33EYzK0msrhHp-qaDtt1uObGLEPZBhacNnwlGA7_QutEq6pd9QGwf6loteFQ" alt="Villa Brisa del Mar" class="w-full h-full object-cover">
+        <span class="absolute top-gutter-sm left-gutter-sm bg-warm-ivory text-charcoal px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest">En Venta</span>
+      </div>
+      <div class="p-gutter-md flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Nosara, Guanacaste</span>
+        <h3 class="font-headline text-headline-sm text-charcoal">Villa Brisa del Mar</h3>
+        <p class="font-body text-body-md font-medium text-charcoal tabular-nums">$3,890,000 USD</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant pt-gutter-xs border-t border-stone tabular-nums">5 Hab · 5.5 Baños · 740 m²</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- Mobile Final CTA & Footer -->
+  <section id="m-cta" class="bg-charcoal text-warm-ivory px-page-margin-mobile py-section-sm flex flex-col gap-gutter-md">
+    <h2 class="font-display text-display-md-mobile text-pure-white" data-design-text-token="display-md-mobile">Tu próximo capítulo comienza aquí.</h2>
+    <a href="#m-featured" class="w-full py-gutter-md bg-warm-ivory text-charcoal rounded-sm text-center font-label text-label-sm uppercase tracking-widest">Descubre tu próximo hogar</a>
+    <p class="font-body text-body-sm text-warm-ivory/80 pt-gutter-md border-t border-pure-white/15">
+      Designed &amp; Developed by AB Studio · Concept website.
+    </p>
+  </section>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      lucide.createIcons();
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const drawer = document.getElementById('mobile-drawer');
+      menuBtn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+    });
+  </script>
+
+
+</body></html>

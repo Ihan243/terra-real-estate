@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TERRA — Detalle y Guardadas Móvil (390px)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F5F3ED',
+        'charcoal': '#242622',
+        'olive': '#777D6B',
+        'bronze': '#B29B80',
+        'stone': '#D9D4CA',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#242622',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#30312D',
+        'light-on-primary-container': '#F5F3ED',
+        'light-secondary': '#5B6150',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE2CD',
+        'light-on-secondary-container': '#2D3224',
+        'light-tertiary': '#6E5B44',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F9DEC0',
+        'light-on-tertiary-container': '#261907',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F5F3ED',
+        'light-on-background': '#242622',
+        'light-surface': '#F5F3ED',
+        'light-surface-dim': '#D9D4CA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3ED',
+        'light-surface-container': '#EAE8E2',
+        'light-surface-container-high': '#E4E2DD',
+        'light-surface-container-highest': '#D9D4CA',
+        'light-on-surface': '#242622',
+        'light-on-surface-variant': '#454742',
+        'light-outline': '#767872',
+        'light-outline-variant': '#D9D4CA',
+        'light-inverse-surface': '#242622',
+        'light-inverse-on-surface': '#F5F3ED',
+        'light-scrim': '#000000',
+        'dark-primary': '#F5F3ED',
+        'dark-on-primary': '#242622',
+        'dark-primary-container': '#30312D',
+        'dark-on-primary-container': '#E4E2DD',
+        'dark-secondary': '#C3C9B4',
+        'dark-on-secondary': '#2D3224',
+        'dark-secondary-container': '#434939',
+        'dark-on-secondary-container': '#EEF3DD',
+        'dark-tertiary': '#DCC2A6',
+        'dark-on-tertiary': '#3D2E19',
+        'dark-tertiary-container': '#55442E',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1C18',
+        'dark-on-background': '#F5F3ED',
+        'dark-surface': '#1A1C18',
+        'dark-surface-dim': '#131410',
+        'dark-surface-bright': '#2F312D',
+        'dark-surface-container-lowest': '#131410',
+        'dark-surface-container-low': '#242622',
+        'dark-surface-container': '#2A2B27',
+        'dark-surface-container-high': '#353631',
+        'dark-surface-container-highest': '#454742',
+        'dark-on-surface': '#F5F3ED',
+        'dark-on-surface-variant': '#C6C7C1',
+        'dark-outline': '#90918C',
+        'dark-outline-variant': '#454742',
+        'dark-inverse-surface': '#F5F3ED',
+        'dark-inverse-on-surface': '#242622',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'card-padding': '24px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'section-xl': '128px',
+        'page-margin-mobile': '20px',
+        'page-margin-desktop': '64px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '500ms',
+        'image-reveal': '700ms',
+        'door-pivot': '2000ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-reveal': '0ms',
+        'door-pivot': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'door-pivot': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-warm-ivory text-charcoal min-h-[884px] antialiased pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <header class="sticky top-0 z-40 bg-warm-ivory border-b border-stone px-page-margin-mobile h-16 flex items-center justify-between">
+    <span class="font-label text-label-md uppercase tracking-widest text-charcoal font-semibold">TERRA</span>
+    <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Detalle · 390px</span>
+  </header>
+
+  <!-- Touch Swipe Gallery -->
+  <section aria-label="Galería táctil" class="relative bg-charcoal">
+    <div class="flex overflow-x-auto snap-x snap-mandatory">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ42VEWzIx2QlMPHXAXuUImmk6cOcC9u3ug6luChwW9YVqM86aW2gwCxPGQI4EVVgKTbvQoBQ8TKdnnR1dJlTc4aDqOmFllQ4-KB8tDiRg3tNXc6lk3YyQmN2Zuoyy94gUgU2I78aLlj8q_813z_Dg_TYQ6mkeO6DkNp44eIrrAuW0khjWwdX2f0k1i2vRAfScMlcUXolWZBg72YMZVKUO2y3hdro6srWM5m9tyNwT-j_2-9jkVlQu2GsVNxY" alt="Casa Horizonte exterior" class="w-full shrink-0 snap-center aspect-[4/3] object-cover">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDoQNXfzsxANKSDOcaSs2fXnw5-lR08mTmDi-ofIuhFV1-MeL7XJ-jdsLd4Diwg8fLQ7dLxbXMVsWfqurs_ICYlt2LNPokm-Kkm2e8k-PY0HG9HvvJkVRy7NmHSvtGgYXezjV8QtvS17_S2H1IdB0k_owZosIuPsDuB73kr95ir6BLlBHCrorPIIjpoEaxUB2rstYtHUuJrLfBlhGQqmplwsy6JOjkX4hVcMYHfrNfDA3g_h05FKlW73honUma" alt="Sala principal" class="w-full shrink-0 snap-center aspect-[4/3] object-cover">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLBc4wtLu9PxVf3IJC8j104jemJtQO1Q416XC9wP6vxDYDvflORAUFZkcN9XT8dW8x3kmbhpxodx5YlBfN3KiVwv8F4d6F_DKUQ30e1b2PjbFmMqAaORy_RmyqzrD7etMGbGoITSIimi1vtxRFN_Veg--gXCCCwO4kqgxDqkStjksyC8o99CWlwuLTruYTFbW8CzQ9xuwKW4Oleggct_w8kXzK4kdP-PQ3m1WH504dBfl1b2xBuCM-Hk6zYj5-bfU" alt="Cocina en travertino" class="w-full shrink-0 snap-center aspect-[4/3] object-cover">
+    </div>
+    <span class="absolute bottom-gutter-sm right-gutter-sm bg-charcoal/85 text-pure-white px-gutter-sm py-gutter-xs font-label text-label-sm uppercase tracking-widest">Deslizar · 1 / 3</span>
+  </section>
+
+  <main class="px-page-margin-mobile py-gutter-xl flex flex-col gap-gutter-xl">
+    <section class="flex flex-col gap-gutter-xs border-b border-stone pb-gutter-lg">
+      <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Escazú · Datos Demostración</span>
+      <h1 class="font-display text-display-md-mobile text-charcoal" data-design-text-token="display-md-mobile">Casa Horizonte</h1>
+      <p class="font-headline text-headline-sm text-charcoal tabular-nums">$895,000 USD</p>
+      <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">4 Hab · 4.5 Baños · 480 m² const. · 1,200 m² terreno</p>
+    </section>
+
+    <section class="flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-headline-sm text-charcoal">Descripción</h2>
+      <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+        Concreto expuesto, celosías de teca certificada y ventanales piso a techo hacia el Valle Central.
+      </p>
+    </section>
+
+    <!-- Saved Properties Mobile Section -->
+    <section class="border-t border-stone pt-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-sm text-charcoal">Guardadas (1)</h2>
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary">Local</span>
+      </div>
+      <div class="bg-pure-white border border-stone p-gutter-sm flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCY553lRdoVnj_552shJBTnkuYL3StJz3m6O3gjMZ-b1JN5gbVsnpcOsmi87TJ0Zxyp_MdwNLuq23kuaABJRLlZC_U_0kOnLDJ55CCaWVeN-Tl6XvDa99zr7CPXATIu5DPGC7ghboXzQ4W4W34QaiWOipRtZOpHXqmLm5HBX6qyaoRn8KIhxN0NIOucY7I-xuMrDxoE9vcFD7Q8ZiU5_FYH29IckeOKSKqt6Zx6hZPTwkRnvBjCY8jM4QyqQA" alt="Canopy Estate" class="w-20 h-16 object-cover">
+        <div class="flex-1 min-w-0">
+          <h3 class="font-headline text-headline-sm text-charcoal truncate">Canopy Estate</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums">Nosara · $1,450,000 USD</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom Mobile Contact Dock -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-pure-white border-t border-stone px-page-margin-mobile py-gutter-sm flex gap-gutter-sm">
+    <button type="button" class="flex-1 py-gutter-sm bg-charcoal text-pure-white rounded-sm font-label text-label-sm uppercase tracking-widest">Agendar visita</button>
+    <button type="button" class="flex-1 py-gutter-sm border border-charcoal text-charcoal rounded-sm font-label text-label-sm uppercase tracking-widest">Información</button>
+  </div>
+
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+
+
+</body></html>
